@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Spider-Man Site</title>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.cdnfonts.com/css/port118" rel="stylesheet" />
+  </head>
+
+  <body>
+    <div class="main-content">
+      <div class="spiderman-pic-container">
+        <img
+          id="spiderman-img"
+          class="spiderman-pic"
+          src="images/spiderman_pic.jpg"
+          alt="Spider-Man Headshot"
+        />
+      </div>
+      <h1 id="spiderman-header">Spider-Man</h1>
+      <h1 id="goblin-header" hidden>Green Goblin</h1>
+      <p id="spiderman-p">
+        Bitten by a radioactive spider, Peter Parker gained incredible powers
+        including superhuman strength, the ability to cling to walls, and a
+        precognitive "spider-sense." As Spider-Man, he swings through New York
+        City protecting its citizens while balancing the challenges of everyday
+        life. With great power comes great responsibility.
+      </p>
+
+      <p id="goblin-p" hidden>
+        Norman Osborn, a brilliant industrialist and scientist, became the
+        Green Goblin after a dangerous serum enhanced his physical abilities
+        and twisted his mind. Possessing superhuman strength, agility, and
+        intelligence, he wields advanced weapons and glider technology to
+        terrorize New York City. Driven by ambition and obsession, the
+        Green Goblin challenges Spider-Man at every turn, proving that
+        great power can also come with great madness.
+      </p>
+
+      <audio id="thwipAudio" src="audio/thwip.mp3" preload="auto"></audio>
+      <audio id="goblinlaugh" src="audio/goblinlaugh.mp3" preload="auto"></audio>
+      <button class="join-btn" id="hero-villain-btn">
+        Tired of being a hero?
+      </button>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

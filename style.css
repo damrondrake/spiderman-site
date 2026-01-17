@@ -1,0 +1,91 @@
+html, body {
+    font-family: 'PORT118', sans-serif;
+    font-size: 24px;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-image: linear-gradient(to bottom right, red, blue);
+}
+
+.spiderman-pic-container {
+    width: 150px;
+    height: 150px;
+    overflow: hidden;
+    border-radius: 50%;
+    border: 2px solid white;
+}
+
+.spiderman-pic {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.main-content {
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 100vh;
+    gap: 10px;
+}
+
+.main-content h1 {
+    font-size: 64px;
+    margin: 0;
+    color: #B5B7BB;
+    letter-spacing: 4.5px;
+}
+
+.main-content p{
+    max-width: 70ch;
+    line-height: 1.3;
+}
+
+.join-btn {
+    background-color: green;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 24px;
+    cursor: pointer;
+    font-family: 'PORT118', sans-serif;
+    transition-duration: 0.8s;
+}
+
+.join-btn:hover {
+    background-color: purple;
+    transform: scale(1.2);
+}
+
+body.switch-mode {
+    background-image: linear-gradient(to top right, green, purple);
+}
+
+body.switch-mode .join-btn {
+    background-color: red;
+}
+
+body.switch-mode .join-btn:hover {
+    background-color: blue;
+}
+
+.spiderman-pic, #spiderman-p, #goblin-p, #spiderman-header, #goblin-header {
+  transition: opacity 0.4s ease;
+}
+
+/* Responsive Styling */
+
+@media (max-width: 600px) {
+    .main-content h1 {
+        font-size: 34px;
+    }
+}
